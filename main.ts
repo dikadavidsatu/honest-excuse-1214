@@ -7,12 +7,17 @@
 //  3. Honest and small: one unchecked calendar, three days of hoping.
 //  4. Relatable: everyone has said yes first and checked later.
 //  5. One sentence, lands without setup.
+//
+// Revision after first local test (127 chars, valid): the draft read a
+// little generic, so it gained a concrete Monday anchor — said yes
+// Monday, three days of hoping, deadline missed — and the more spoken
+// "before I checked" in place of "before checking".
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const excuse: string =
-  "Sorry, I said yes before checking my calendar, then spent three days hoping one of my other yeses would politely cancel itself.";
+  "Sorry, I said yes on Monday before I checked my calendar, then spent three days hoping one of my other yeses would politely cancel itself.";
 
 const outDir: string = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 
