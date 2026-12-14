@@ -1,0 +1,1 @@
+{"description":"Writes one honest one-line excuse for a missed deadline.","engines":{"node":">=22"},"license":"MIT","name":"honest-excuse-1214","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
